@@ -1,0 +1,15 @@
+erpl-proto — SAP RFC protocol library for Rust
+Copyright (c) 2026 DataZoo GmbH
+
+Licensed under the Business Source License 1.1. See LICENSE.
+
+This product is not affiliated with, sponsored by, or endorsed by SAP SE.
+"SAP", "ABAP" and "NetWeaver" are trademarks of SAP SE.
+
+The wire protocol implemented here is specified in a separate specification
+maintained by DataZoo GmbH, derived from packet captures of network traffic.
+Each rule there cites the capture that evidences it. The specification and the
+captures are not part of this distribution.
+
+This distribution contains no part of the SAP NetWeaver RFC SDK or of SAP's
+CommonCryptoLib.

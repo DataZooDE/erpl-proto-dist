@@ -1,0 +1,5 @@
+BXML?VER0.7?ENCutf-8+asx+http://www.sap.com/abapxml:+abap<+version@A1.0+asxhint+http://www.sap.com/abapxml/hint:*+values<+IV_CHAR<	Tbasxml chars>+IV_CURR<
+T	-98765.43>+IV_DATE<T
+2026-08-30>+	IV_DECF16<T1.20>+	IV_DECF34<T-12345.678901234567890123456789>+IV_FLOAT<T%-0.0025000000000000000520417042793042>+IV_INT1<T200>+IV_INT2<T-12345>+IV_INT4<T-2000000000>+IV_INT8<T-9223372036854775807>+IV_NUMC<T
+0123456789>+IV_QUAN<T
+-12345.678>+IV_RAW<BÞ­¾ï>+IV_STR<Ta string value>+IV_TIME<T23:59:59>+IV_UTC<T2026-08-30T23:59:58.1234567Z>+IT_ROWS<+lines@A0>>>

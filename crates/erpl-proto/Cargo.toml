@@ -1,0 +1,44 @@
+[package]
+name = "erpl-proto"
+publish = false
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+# Async frontend. The protocol is shared with the blocking client; this adds
+# only a tokio-based driver.
+async = ["dep:tokio"]
+# SNC. Optional because it needs SAP's CommonCryptoLib at runtime.
+snc = ["dep:erpl-proto-snc"]
+# Exposes constructors that build a `Connection` around an arbitrary stream
+# without a handshake, so downstream crates can exercise their handle
+# registries and locking without a live server. Never enabled in a shipped
+# build.
+test-support = []
+# WebSocket RFC transport. Optional because it pulls a pure-Rust TLS stack
+# (rustls); the classic transport keeps the crate dependency-light without it.
+wsrfc = ["dep:rustls"]
+
+[dependencies]
+erpl-proto-wire.workspace = true
+tokio = { version = "1", features = ["net", "io-util", "time", "rt", "macros"], optional = true }
+erpl-proto-snc = { version = "0.0.1", path = "../erpl-proto-snc", optional = true }
+serde = { version = "1", features = ["derive"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"], optional = true }
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["net", "io-util", "time", "rt", "rt-multi-thread", "macros"] }
+
+[target.'cfg(unix)'.dependencies]
+# MSG_DONTWAIT for the cancel record (it must never block the caller of
+# RfcCancel on a peer that has stopped reading).
+libc = "0.2.189"
+
+[target.'cfg(unix)'.dev-dependencies]
+libc = "0.2.189"

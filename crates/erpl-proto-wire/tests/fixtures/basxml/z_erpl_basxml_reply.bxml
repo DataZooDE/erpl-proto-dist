@@ -1,0 +1,6 @@
+BXML?VER0.7?ENCutf-8+asx+http://www.sap.com/abapxml:+abap<+version@A1.0+asxhint+http://www.sap.com/abapxml/hint:*+values<+EV_CHAR<	Tbasxml chars>+EV_CURR<
+T	-98765.43>+EV_DATE<T
+2026-08-30>+	EV_DECF16<T1.20>+	EV_DECF34<T-12345.678901234567890123456789>+EV_FLOAT<T-2.5000000000000001E-3>+EV_INT1<T200>+EV_INT2<T-12345>+EV_INT4<T-2000000000>+EV_INT8<T-9223372036854775807>+EV_NUMC<T
+0123456789>+EV_QUAN<T
+-12345.678>+EV_RAW<BÞ­¾ï>+EV_STR<Ta string value>+EV_TIME<T23:59:59>+EV_UTC<T2026-08-30T23:59:58.1234567Z>+IT_ROWS<+lines@A1+RFCTEST<+RFCFLOAT<T0>+RFCCHAR1<>+RFCINT2<T0>+RFCINT1<T0>+RFCCHAR4< >+RFCINT4<!T0>+RFCHEX3<">+RFCCHAR2<#>+RFCTIME<$T00:00:00>+RFCDATE<%T
+0000-00-00>+RFCDATA1<&>+RFCDATA2<'>>>>>

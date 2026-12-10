@@ -1,0 +1,15 @@
+[package]
+name = "erpl-proto-arrow"
+publish = false
+repository.workspace = true
+rust-version.workspace = true
+description = "Columnar (Apache Arrow) decoding for erpl-proto table reads"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+erpl-proto.workspace = true
+arrow-array = "56"
+arrow-schema = "56"

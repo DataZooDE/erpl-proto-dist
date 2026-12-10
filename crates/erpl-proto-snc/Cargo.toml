@@ -1,0 +1,19 @@
+[package]
+name = "erpl-proto-snc"
+publish = false
+repository.workspace = true
+rust-version.workspace = true
+description = "SNC (Secure Network Communications) for erpl-proto, via GSS-API"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+# Separate from erpl-proto-wire deliberately: SNC needs unsafe FFI into an external
+# GSS-API library, and erpl-proto-wire is #![forbid(unsafe_code)]. Keeping the
+# unsafe in one small crate means the protocol core stays provably safe.
+
+[dependencies]
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
